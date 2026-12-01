@@ -1,0 +1,6 @@
+python-telegram-bot[job-queue]==21.6
+Pillow==11.0.0
+imageio==2.36.0
+imageio-ffmpeg==0.5.1
+python-dotenv==1.0.1
+pytz==2024.2
